@@ -12,3 +12,4 @@ Notes:
 - Data persists locally in browser localStorage.
 - Export per-hotel Excel via the Export button.
 - Monthly WhatsApp summary opens WhatsApp Web with a prefilled text; attach photos manually.
+"# Rainbow-CRM-HOTEL" 
