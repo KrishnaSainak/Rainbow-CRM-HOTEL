@@ -1,0 +1,19 @@
+
+:root{
+  --brand-teal: #216b6b;
+  --brand-gold: #f5df8d;
+  --muted: #6b7280;
+}
+body { margin:0; font-family: 'Poppins', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: linear-gradient(180deg,#f6faf9 0%, #eaf6f5 100%); }
+.header-brand { background: linear-gradient(90deg,var(--brand-teal), #2f8e8e); color: white; }
+.card { transition: transform .18s cubic-bezier(.2,.8,.2,1), box-shadow .18s; }
+.card:hover { transform: translateY(-6px) scale(1.005); box-shadow: 0 12px 30px rgba(16,24,40,0.12); }
+.btn-primary { background: var(--brand-teal); color: white; border-radius: 10px; padding: .5rem .9rem; }
+.btn-accent { background: var(--brand-gold); color: #123; border-radius: 10px; padding: .45rem .8rem; font-weight:600; }
+@keyframes floatlogo { 0%{ transform: translateY(0); } 50%{ transform: translateY(-6px);} 100%{ transform: translateY(0);} }
+.logo-bubble { animation: floatlogo 4s ease-in-out infinite; transform-origin:center; }
+.fade-in { animation: fadeInUp .5s ease both; }
+@keyframes fadeInUp { from { opacity:0; transform: translateY(8px);} to { opacity:1; transform: translateY(0);} }
+.pulse { animation: pulse 1.6s infinite; }
+@keyframes pulse { 0%{ box-shadow: 0 0 0 0 rgba(245,223,141,0.4);} 70%{ box-shadow: 0 0 0 10px rgba(245,223,141,0);} 100%{ box-shadow: 0 0 0 0 rgba(245,223,141,0);} }
+@media(min-width:1024px){ .grid-cols-4-main { grid-template-columns: 320px 1fr 360px; } }
